@@ -70,7 +70,7 @@ void creecompte()
         return;
     }
     printf("Taper votre nom et prenom:\n");
-    scanf("%s", comptes[nbcmpts].nom);
+    scanf(" %[^\n]", comptes[nbcmpts].nom);
     comptes[nbcmpts].balance = 0;
     comptes[nbcmpts].Nbrcompte = nbrcompteunique();
     printf("%d/%s Balance:%.2fDT\n", comptes[nbcmpts].Nbrcompte, comptes[nbcmpts].nom, comptes[nbcmpts].balance);
@@ -162,7 +162,7 @@ int main()
     int choice;
     do
     {
-        printf("\nChoisir une option:\n1.Cree un compte / 2.Deposer de l'argent / 3.Retirer de l'argent / 4.Afficher un compte / 5.Sauveguarder les donnees / 6.Quitter\n ");
+        printf("\nChoisir une option:\n1.Cree un compte / 2.Deposer de l'argent / 3.Retirer de l'argent / 4.Afficher un compte / 5.Sauveguarder les donnees / 6.Quitter\n");
         scanf("%d", &choice);
         if (choice < 1 || choice > 6)
         {
